@@ -1,33 +1,38 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  word-wrap: break-word;
+  background-color: #fff;
+  background-clip: border-box;
+  border: 1px solid rgba(0,0,0,.125);
+  border-radius: 0.25rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
-  }
+.header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+  padding: 0.75rem 1.25rem;
+  font-size: 1.25rem;
+  font-weight: bold; /* Makes the font bold */
+  color: #343a40;
+  text-align: center; /* Centers the text within the header */
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  
 }
 
-body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
+.horizontal-align {
+  display: flex;
+  justify-content: space-around; /* Distributes space evenly around items */
+  align-items: center; /* Vertically centers items */
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+.vertical-align {
+  display: flex;
+  flex-direction: column; /* Stacks items vertically */
+  justify-content: center; /* Centers items along the vertical line */
+  align-items: center; /* Centers items along the horizontal line */
 }
