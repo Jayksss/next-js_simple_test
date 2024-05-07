@@ -1,0 +1,25 @@
+{
+    "diarys": [
+      {
+        "id": "9490",
+        "title": "오늘은 화요일",
+        "content": "고구마를 먹음",
+        "registDate": "2024. 3. 26.",
+        "registDateTime": "20240326224043"
+      },
+      {
+        "id": "fdfd",
+        "title": "고구마를 먹음",
+        "content": "맛있었음",
+        "registDate": "2024. 3. 26.",
+        "registDateTime": "20240326224056"
+      },
+      {
+        "id": "78c7",
+        "title": "아이고",
+        "content": "영감",
+        "registDate": "2024. 3. 26.",
+        "registDateTime": "20240326224108"
+      }
+    ]
+  }
